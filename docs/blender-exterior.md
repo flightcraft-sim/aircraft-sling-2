@@ -76,7 +76,7 @@ letter geometry are used. Both sides bake the configured registration; V5 defaul
 V5 uses Blender 5.x's `MULTIPLE_SCATTERING` sky. Its sun elevation is 28°, rotation 295°,
 angular size 0.53°, and intensity 1. The world sun disk is disabled because the matched separate
 SUN supplies direct light. Sky-node configuration runs before modeling and baking to catch API
-incompatibilities early. V5 uses the pack's b982418 default N371FC, adding original 7, F, and open
+incompatibilities early. V5 uses the pack's 77d4972 default N371FC, adding original 7, F, and open
 elliptical-arc C glyphs. No geometry allocation or acceptance budgets change from V4. V5 ran cleanly after flight lead corrected `dust_density` to Blender 5.2's `aerosol_density`;
 all five Cycles stills and three LODs completed. The checked-in source preserves that correction.
 
